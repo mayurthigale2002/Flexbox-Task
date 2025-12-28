@@ -1,0 +1,277 @@
+html {
+  scroll-behavior: smooth;
+}
+
+
+
+body{
+    background-color: rgba(12, 0, 12, 0.406);
+    transition: color 2s ease-in-out;
+}
+
+
+
+
+
+#Navbar{
+    position: fixed;
+    width: 98.8%;
+    height: 75px;
+    background-color: rgba(144, 171, 171, 0.806);
+    /* border: 2px solid rgb(232, 218, 218); */
+    z-index: 1000;
+    /* border-radius: 10px; */
+    
+    
+    
+}
+
+
+#abc{
+    width: 600px;
+    height: 40%;
+   
+    margin-top: 5px;
+    margin-left: 10px;
+    font-size: 2em;
+    color: rgba(220, 192, 192, 0.664);
+    position: absolute;
+    float: right;
+    right: 280px;
+    text-shadow: 3px 3px 2px rgb(31, 4, 4);
+    font-family: Helvetica, sans-serif;
+
+
+}
+header{
+    text-shadow: 2px 2px 2px rgb(207, 8, 108);
+    font-family: cursive;
+    
+}
+
+#anchor{
+    position: absolute;
+    top:50px;
+    right: 500px;
+    align-items: last baseline;
+    /* text-shadow: 3px 3px 2px rgb(31, 4, 4); */
+    
+
+
+}
+
+
+
+
+#parent{
+    width: 100%;
+    height: 500px;
+    
+    
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row-reverse;
+    justify-content: space-evenly;
+    background-image: url("./headbackground.jpg");
+    background-size: cover;
+    top: 20px;
+    
+
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+
+p
+{
+    width: 50%;
+    
+    font-size: xx-large;
+    margin-right: 500px;
+    color: rgb(236, 231, 231);
+    
+    
+}
+
+h3{
+    
+    margin-bottom: 0px;
+    font-size: small;
+    margin-top: 100px;
+    color: rgb(255, 255, 255);
+    
+}
+
+img{
+    width: 340px;
+    height: 200px;
+    border-radius: 10px;
+    margin: 5px;
+    overflow: scroll;
+}
+
+
+#parent2{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    justify-content: space-evenly;
+    margin-top: 20px;
+}
+
+
+header{
+    width: 100%;
+    height: 40px;
+    font-size: xx-large;
+    align-items: center;
+    margin-top: 20px;
+    color: rgb(255, 255, 255);
+    background-color: rgba(182, 201, 161, 0.422);
+}
+
+#section2{
+    width: 100%;
+    padding: 20px;
+    background-color: rgb(26, 32, 32);
+
+b{
+    font-size: xx-large;
+}    
+
+p{
+    font-size: xx-small;
+    color: rgb(255, 255, 255);
+    margin-left: 20px;
+    margin-right: 20px;
+    
+}
+
+
+
+
+
+}
+.child{
+    width: 350px;
+    height: 400px;
+    background-color: rgba(144, 171, 171, 0.479);
+    /* border: 2px solid red; */
+    border-radius: 10px;
+    position: relative;
+    display: inline-block;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 30px;
+}
+
+.childest{
+     width: 350px;
+    height: 400px;
+    background-color: rgba(144, 171, 171, 0.479);
+    /* border: 2px solid red; */
+    border-radius: 10px;
+    position: relative;
+    display: inline-block;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 30px;
+    margin: 20px;
+    overflow: hidden;
+
+
+}
+
+.childer{
+    width: 500px;
+    height: 400px;
+    background-color: rgba(144, 171, 171, 0.479);
+    /* border: 2px solid red; */
+    border-radius: 10px;
+    position: relative;
+    display: inline-block;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 30px;
+    margin: 30px;
+    
+    
+}
+
+
+
+
+
+
+
+
+.site-footer {
+    background-color: #2c3e5094;
+    color: whitesmoke;
+    padding: 0px 0px;
+    font-size: 14px;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 200px;
+    margin: 20px;
+}
+
+.footer-column h4 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: whitesmoke;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li a,
+.footer-column address a {
+    color: rgb(203, 196, 196);
+    text-decoration: none;
+    line-height: 1.5;
+    transition: color 0.3s ease;
+}
+
+.footer-column ul li a:hover,
+.footer-column address a:hover {
+    color: whitesmoke;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    text-align: center;
+}
+
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-column {
+        text-align: center;
+        
+    }
+}
+
